@@ -7,6 +7,9 @@ https://forum.unity.com/threads/how-to-display-data-from-json-from-web-server-on
 https://answers.unity.com/questions/935800/read-json-file-data-which-saved-in-server.html
 https://answers.unity.com/questions/475102/instantiating-gameobject-with-custom-class-propert.html
 
+https://forum.unity.com/threads/jsonutility-fromjson-error-invalid-value.421291/
+https://answers.unity.com/questions/844423/wwwtext-not-reading-utf-8-text.html
+
 ***
 https://docs.unity3d.com/Manual/RunningEditorCodeOnLaunch.html
 https://docs.unity3d.com/Manual/UsingDLL.html
