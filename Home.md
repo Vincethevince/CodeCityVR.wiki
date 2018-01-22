@@ -9,6 +9,8 @@ https://answers.unity.com/questions/475102/instantiating-gameobject-with-custom-
 
 https://forum.unity.com/threads/jsonutility-fromjson-error-invalid-value.421291/
 https://answers.unity.com/questions/844423/wwwtext-not-reading-utf-8-text.html
+https://forum.unity.com/threads/how-to-load-an-array-with-jsonutility.375735/
+https://stackoverflow.com/questions/36239705/serialize-and-deserialize-json-and-json-array-in-unity
 
 ***
 https://docs.unity3d.com/Manual/RunningEditorCodeOnLaunch.html
